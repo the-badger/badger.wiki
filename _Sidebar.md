@@ -5,7 +5,7 @@
 
 **Badges**
 * [[Authentication|badges#authentication]]
-* [[Create a badge|badges#create-badge]]
+* [[Create a badge|badges#create-a-badge]]
 * [[List all badges|badges#list-badges]]
 * [[Get a single badge|badges#get-badge]]
 * [[Edit a badge|badges#edit-badge]]
