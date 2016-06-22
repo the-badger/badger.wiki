@@ -1,7 +1,7 @@
 **Overview**
-* [[Schema|overview#schema]]
-* [[Hypermedia|overview#hypermedia]]
-* [[Pagination|overview#pagination]]
+* [[Schema|home#schema]]
+* [[Hypermedia|home#hypermedia]]
+* [[Pagination|home#pagination]]
 
 **Badges**
 * [[Authentication|badges#authentication]]
