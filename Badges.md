@@ -70,6 +70,8 @@ Location: https://api.badger.local/badges/1265f62f-f4ff-11e5-832b-b86b23bc0685
 
 # List all badges
 
+Note that administrators can see all badges, regardless of tags they belong to.
+
 ```
 GET /badges
 ```
@@ -84,8 +86,6 @@ Name | Type | Description
 `direction`|`string`| The direction of the sort. Can be either `asc` or `desc`. Default: `desc`
 
 ### Response
-
-Note that administrators can see all badges, regardless of tags they belong to.
 
 ##### Headers
 ```
